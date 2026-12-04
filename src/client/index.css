@@ -1,0 +1,101 @@
+@import "tailwindcss";
+
+:root {
+  --bg-canvas: #f7f4ee;
+  --bg-surface: #ffffff;
+  --bg-subtle: #efeae0;
+  --text-primary: #1c1917;
+  --text-secondary: #524c44;
+  --border-subtle: #d8d1c5;
+  --border-control: #6e655a;
+  --core-forest: #1e4d3b;
+  --core-forest-fg: #ffffff;
+  --core-slate: #2f3e46;
+  --accent: #b24320;
+  --accent-fg: #ffffff;
+  --status-done-bg: #e6f4ec;
+  --status-done-fg: #165339;
+  --status-warn-bg: #fdf1e2;
+  --status-warn-fg: #7c3e0a;
+  --status-danger-bg: #fceaea;
+  --status-danger-fg: #8f2020;
+}
+
+[data-theme="dark"] {
+  --bg-canvas: #161513;
+  --bg-surface: #211f1c;
+  --bg-subtle: #2c2925;
+  --text-primary: #f5f2eb;
+  --text-secondary: #c2bbb0;
+  --border-subtle: #3b3731;
+  --border-control: #938a7c;
+  --core-forest: #6bc29b;
+  --core-forest-fg: #161513;
+  --core-slate: #c2bbb0;
+  --accent: #e87a54;
+  --accent-fg: #161513;
+  --status-done-bg: #153024;
+  --status-done-fg: #86dfb7;
+  --status-warn-bg: #352414;
+  --status-warn-fg: #f3ba78;
+  --status-danger-bg: #381a1a;
+  --status-danger-fg: #f59e9e;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+  font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: clip;
+}
+
+.font-display {
+  font-family: "Fraunces", Georgia, serif;
+}
+
+.page-title {
+  font-family: "Fraunces", Georgia, serif;
+  font-size: clamp(1.5rem, 1.2rem + 1.4vw, 2.15rem);
+  line-height: 1.18;
+  font-weight: 600;
+  letter-spacing: -0.015em;
+}
+
+.section-title {
+  font-family: "Fraunces", Georgia, serif;
+  font-size: clamp(1.125rem, 1rem + 0.5vw, 1.375rem);
+  line-height: 1.25;
+  font-weight: 600;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+input,
+select,
+textarea {
+  background-color: var(--bg-surface);
+  color: var(--text-primary);
+  border: 1px solid var(--border-control);
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: var(--text-secondary);
+  opacity: 0.85;
+}
